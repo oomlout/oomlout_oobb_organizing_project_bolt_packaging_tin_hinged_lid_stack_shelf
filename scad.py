@@ -129,8 +129,8 @@ def make_scad(**kwargs):
         extras.append("lifter_only")
 
         sizes = []
-        sizes.append([9,14])
-        sizes.append([11,12]) #version 2
+        #sizes.append([9,14])
+        #sizes.append([11,12]) #version 2
         sizes.append([11,11]) #version 2
 
         for nam in names:
