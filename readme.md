@@ -3,7 +3,7 @@
 <!-- workshop:start -->
 Stack hinged tins in open-front bays. Choose fixed posts or separate lifters according to the headroom required.
 
-[Example design](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/) · [Print project](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/working.3mf) · [Offline guide](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/assembly/assembly_instructions.html) · [Assembly PDF](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/) · [Print project](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/working.3mf) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/assembly/assembly_instructions.html) · [Assembly PDF](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![a sliding tin bay](showcase/in-use.jpg)](showcase/workshop.blend)
 

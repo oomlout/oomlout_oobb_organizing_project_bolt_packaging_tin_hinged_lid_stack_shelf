@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/
   title: Stack shelves for hinged tins
   featured: project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra
   purpose: Stack hinged tins in open-front bays. Choose fixed posts or separate lifters according to the headroom

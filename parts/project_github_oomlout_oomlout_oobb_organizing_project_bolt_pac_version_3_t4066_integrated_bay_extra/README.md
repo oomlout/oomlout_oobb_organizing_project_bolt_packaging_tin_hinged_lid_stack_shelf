@@ -1,7 +1,7 @@
 # T4066 / 21 mm gap / fixed posts
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf)
 
 **Before you print** — Measure the closed tin including hinge and rolled rim. The fixed-post T4066 bay provides a 21 mm gap.
 
