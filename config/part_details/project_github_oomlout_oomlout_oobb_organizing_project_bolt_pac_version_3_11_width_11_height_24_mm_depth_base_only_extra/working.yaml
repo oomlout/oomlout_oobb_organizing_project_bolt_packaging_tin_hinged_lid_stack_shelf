@@ -1,0 +1,12 @@
+kind: base
+width: 11
+height: 11
+depth: 24
+printed_pieces:
+- role: base
+  part: base
+  name: Flat frame
+  quantity: 1
+  plate: 1
+  index: 1
+  slot: 1

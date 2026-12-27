@@ -1,0 +1,12 @@
+kind: spacer
+width: 11
+height: 11
+depth: 24
+printed_pieces:
+- role: spacer
+  part: spacer
+  name: Spacer
+  quantity: 11
+  plate: 1
+  index: 1
+  slot: 1

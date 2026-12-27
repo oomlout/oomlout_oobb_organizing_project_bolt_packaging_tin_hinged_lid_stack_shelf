@@ -1,0 +1,19 @@
+kind: integrated
+width: 11
+height: 11
+depth: 24
+printed_pieces:
+- role: shelf
+  part: shelf
+  name: Shelf with posts
+  quantity: 1
+  plate: 1
+  index: 1
+  slot: 1
+- role: cap
+  part: base
+  name: Top frame
+  quantity: 1
+  plate: 2
+  index: 2
+  slot: 1

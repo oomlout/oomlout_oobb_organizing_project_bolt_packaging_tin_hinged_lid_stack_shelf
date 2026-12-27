@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra
+index: 2
+role: spacer
+name: Spacer
+folder: part_2
+step: 2
+links:
+  a: https://oom.lt/a/1hn74r_2
+  bip: https://oom.lt/bip/change_machine_abstract_afraid_2
+  md5: https://oom.lt/md5/2630b0_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_2
+quantity: 11
+plate: 1
+filament: 1
+usage: Print both plates. Plate 1 has the bottom frame and eleven spacers. Plate 2
+  has the second flat frame.
+png_sha256: 40a92ff320db06b9c10b86e84d13353152f1c01e5eb13674ff76f53fa7cead14
+stl_sha256: d1054432df30ba82000be4654bcb4384fbca114cdfc0ab27efc241c7be9bf955
+scad_sha256: 513c64eefa2c436afe1afe952ebbccd3ae3bdcf85c7ba9391bc5ea949a76dbf4

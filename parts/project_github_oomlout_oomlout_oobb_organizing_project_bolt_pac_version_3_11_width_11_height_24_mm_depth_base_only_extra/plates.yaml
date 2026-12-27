@@ -1,0 +1,55 @@
+project: Flat frame
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 62108166c7f2665de4417396ae451e74726e4922f910a7c3002778a7162bf004
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_11_width_11_height_24_mm_depth_base_only_extra
+    name: Flat frame
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_11_width_11_height_24_mm_depth_base_only_extra/3dpr.stl
+    source_sha256:
+    - 66ab60bb6f3b9eabf3abf134738ccc01f02ffc84b0d28db409d362cf8d6816e9
+    objects:
+    - name: Flat frame
+      filament: 1
+    printed_pieces: 1
+    notes: Replacement layout. Print flat.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 62108166c7f2665de4417396ae451e74726e4922f910a7c3002778a7162bf004
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 767633
+    warnings: ''
+    pause_after_mm: []

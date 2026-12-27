@@ -1,0 +1,12 @@
+kind: shelf
+width: 11
+height: 11
+depth: 24
+printed_pieces:
+- role: shelf
+  part: shelf
+  name: Shelf with fixed posts
+  quantity: 1
+  plate: 1
+  index: 1
+  slot: 1

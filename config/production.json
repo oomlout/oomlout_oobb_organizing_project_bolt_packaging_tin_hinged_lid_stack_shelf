@@ -1,0 +1,17 @@
+{
+  "shelf": {
+    "folder": "version_3_11_width_11_height_24_mm_depth",
+    "stl": "967e36a7f0a0955e605d665046abed87ebc66c601516293b1b0caf7e88db9c30",
+    "source": "29a37e25baa03c97ca8be0c05b21be2e3c210816001bd7c45c061573c52c5e01"
+  },
+  "base": {
+    "folder": "version_3_11_width_11_height_24_mm_depth_base_only_extra",
+    "stl": "66ab60bb6f3b9eabf3abf134738ccc01f02ffc84b0d28db409d362cf8d6816e9",
+    "source": "08f79af6c13251cbfcfb9d4fabe9356acf413030f5ed1ff7163ec45b5de60c38"
+  },
+  "spacer": {
+    "folder": "version_3_11_width_11_height_24_mm_depth_lifter_only_extra",
+    "stl": "b4a9b02c342e668f935e4641b3cc5006c9e6f7b54e681264a6b8fbb9ed4100d3",
+    "source": "eebe0edc3fba748f32831c0f93bb7c7e3836a92a0aa8f759d8ee21ae56193f02"
+  }
+}

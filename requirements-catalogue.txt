@@ -1,0 +1,13 @@
+PyYAML
+Pillow
+numpy
+trimesh
+
+Jinja2
+-r components/print_profiles/requirements.txt
+
+reportlab
+svglib
+PyMuPDF>=1.24
+manifold3d
+playwright

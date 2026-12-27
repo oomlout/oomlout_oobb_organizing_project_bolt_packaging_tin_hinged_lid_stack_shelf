@@ -1,0 +1,103 @@
+assembly_details:
+  hardware:
+    bolt:
+      name: M6 x 40 bolt
+      quantity: 11
+      source: bolt40
+    nut:
+      name: M6 nut
+      quantity: 11
+      source: nut
+    tin:
+      name: T4066 tin
+      quantity: 1
+      source: tin
+  steps:
+  - action: Pass eleven bolts up through the bottom frame. Face the edge with just
+      two corner holes towards you.
+    add:
+    - base
+    - bolt
+    title: Start the bolts
+  - action: Slide one spacer onto each bolt. Lower the top frame. Match all eleven
+      holes and keep the five-hole edge at the back.
+    add:
+    - spacer
+    - cap
+    title: Fit the top
+  - action: Start all 11 nuts by hand. Check thread engagement and tighten evenly
+      without bowing either frame.
+    add:
+    - nut
+    title: Secure the frame
+  - action: Slide the closed tin in narrow end first. Leave the front projecting for
+      a grip. Remove the tin before opening it.
+    add:
+    - tin
+    title: Test the tin
+classification: project
+color: oomlout_oobb_organizing_project_bolt_pac
+depth: 24
+description_extra: separate_bay_extra
+description_main: version_3_t4066
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 11
+manufacturer: ''
+name: version_3
+oobb_details:
+  depth: 24
+  height: 11
+  kind: separate
+  printed_pieces:
+  - index: 1
+    name: Bottom frame
+    part: base
+    plate: 1
+    quantity: 1
+    role: base
+    slot: 1
+    source: part_1/3dpr
+  - index: 2
+    name: Spacer
+    part: spacer
+    plate: 1
+    quantity: 11
+    role: spacer
+    slot: 1
+    source: part_2/3dpr
+  - index: 3
+    name: Top frame
+    part: base
+    plate: 2
+    quantity: 1
+    role: cap
+    slot: 1
+    source: part_3/3dpr
+  width: 11
+part_number: ''
+size: oomlout
+taxonomy_1: project
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: github
+taxonomy_3: oomlout
+taxonomy_4: oomlout_oobb_organizing_project_bolt_pac
+taxonomy_5: version_3_t4066
+taxonomy_6: separate_bay_extra
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness: 24
+type: github
+width: 11

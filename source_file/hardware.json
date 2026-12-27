@@ -1,0 +1,38 @@
+{
+  "bolt35": {
+    "id": "hardware_bolt_m6_35_mm_length",
+    "md5": "54545eda91c88a53688d9d3d59adf66e",
+    "md5_6_alpha": "3agdae",
+    "short_url": "https://oom.lt/a/3agdae",
+    "bip_url": "https://oom.lt/bip/february_pepper_repeat_castle",
+    "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_bolt_m6_35_mm_length",
+    "record_sha": "80d6cdfe1d976dcd7a23cfc13d89e832dac79479"
+  },
+  "bolt40": {
+    "id": "hardware_bolt_m6_40_mm_length",
+    "md5": "e218f0ec8a75c77df90fa08bfeb3df2c",
+    "md5_6_alpha": "8tl9sg",
+    "short_url": "https://oom.lt/a/8tl9sg",
+    "bip_url": "https://oom.lt/bip/tilt_shy_depth_belt",
+    "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_bolt_m6_40_mm_length",
+    "record_sha": "95d7749fdae150054582fcd401817dc8c19c4778"
+  },
+  "nut": {
+    "id": "hardware_nut_m6",
+    "md5": "0c5aa07f0758332d210758db9c5a2270",
+    "md5_6_alpha": "hcpsye",
+    "short_url": "https://oom.lt/a/hcpsye",
+    "bip_url": "https://oom.lt/bip/arrange_steak_cabin_attitude",
+    "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+    "record_sha": "550f01a9b0284e035d455a4a9fddd35054b1b65c"
+  },
+  "tin": {
+    "id": "packaging_tin_hinged_lid_169_mm_width_130_mm_height_18_mm_depth_350_ml_tinware_direct_t4066",
+    "md5": "a65de53d6d59292797c98b9e15f69c27",
+    "md5_6_alpha": "6hotht",
+    "short_url": "https://oom.lt/a/6hotht",
+    "bip_url": "https://oom.lt/bip/lumber_surprise_april_rigid",
+    "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/packaging_tin_hinged_lid_169_mm_width_130_mm_height_18_mm_depth_350_ml_tinware_direct_t4066",
+    "record_sha": "9e6a24410881baa91689d1c02be88ef6666d3e04"
+  }
+}

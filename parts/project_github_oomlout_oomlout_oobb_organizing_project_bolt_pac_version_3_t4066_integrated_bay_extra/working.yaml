@@ -1,0 +1,248 @@
+assembly_details:
+    hardware:
+        bolt:
+            name: M6 x 35 bolt
+            quantity: 4
+            source: bolt35
+        nut:
+            name: M6 nut
+            quantity: 4
+            source: nut
+        tin:
+            name: T4066 tin
+            quantity: 1
+            source: tin
+    steps:
+    -   action: Point the posts up. Pass four bolts up through the corners. Face the
+            edge with just two corner holes towards you.
+        add:
+        - shelf
+        - bolt
+        title: Start the bolts
+    -   action: Lower the top frame. Match all eleven holes and keep the five-hole
+            edge at the back.
+        add:
+        - cap
+        title: Fit the top
+    -   action: Start all 4 nuts by hand. Check thread engagement and tighten evenly
+            without bowing either frame.
+        add:
+        - nut
+        title: Secure the frame
+    -   action: Slide the closed tin in narrow end first. Leave the front projecting
+            for a grip. Remove the tin before opening it.
+        add:
+        - tin
+        title: Test the tin
+bip_39_2_word_array:
+- reject
+- beyond
+bip_39_2_word_no_space: rejectbeyond
+bip_39_2_word_space: reject beyond
+bip_39_2_word_underscore: reject_beyond
+bip_39_3_word_array:
+- reject
+- beyond
+- attack
+bip_39_3_word_no_space: rejectbeyondattack
+bip_39_3_word_space: reject beyond attack
+bip_39_3_word_underscore: reject_beyond_attack
+bip_39_4_word_array:
+- reject
+- beyond
+- attack
+- okay
+bip_39_4_word_no_space: rejectbeyondattackokay
+bip_39_4_word_space: reject beyond attack okay
+bip_39_4_word_underscore: reject_beyond_attack_okay
+bip_39_full_array:
+- reject
+- beyond
+- attack
+- okay
+- have
+- response
+- run
+- thunder
+- recycle
+- outer
+- vapor
+- body
+bip_39_full_no_space: rejectbeyondattackokayhaveresponserunthunderrecycleoutervaporbody
+bip_39_full_space: reject beyond attack okay have response run thunder recycle outer
+    vapor body
+bip_39_full_underscore: reject_beyond_attack_okay_have_response_run_thunder_recycle_outer_vapor_body
+classification: project
+color: oomlout_oobb_organizing_project_bolt_pac
+depth: 24
+description_extra: integrated_bay_extra
+description_main: version_3_t4066
+directory: parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 11
+id: project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra
+id_no_class: github_oomlout_oomlout_oobb_organizing_bolt_pac_version_3_t4066_integrated_bay_extra
+id_no_size: oobb_organizing_bolt_pac_version_3_t4066_integrated_bay_extra
+id_no_type: oomlout_oomlout_oobb_organizing_bolt_pac_version_3_t4066_integrated_bay_extra
+link_github: https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra
+link_main: https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra
+link_redirect: https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra
+manufacturer: ''
+md5: b4e2b839ccf69b6f6f570cb3f3abc58c
+md5_10: b4e2b839cc
+md5_10_upper: B4E2B839CC
+md5_5: b4e2b
+md5_5_upper: B4E2B
+md5_6: b4e2b8
+md5_6_alpha: 72308o
+md5_6_alpha_legacy: '72308'
+md5_6_alpha_upper: 72308O
+md5_6_upper: B4E2B8
+name: Project Github Oomlout Oomlout Oobb Organizing Project Bolt Pac Version 3 T4066
+    Integrated Bay Extra
+name_no_class: Github Oomlout Oomlout Oobb Organizing Bolt Pac Version 3 T4066 Integrated
+    Bay Extra
+name_no_size: Oobb Organizing Bolt Pac Version 3 T4066 Integrated Bay Extra
+name_no_type: Oomlout Oomlout Oobb Organizing Bolt Pac Version 3 T4066 Integrated
+    Bay Extra
+name_proper: T4066 / 21 mm gap / fixed posts
+name_space: project github oomlout oomlout oobb organizing project bolt pac version
+    3 t4066 integrated bay extra
+name_upper: PROJECT GITHUB OOMLOUT OOMLOUT OOBB ORGANIZING PROJECT BOLT PAC VERSION
+    3 T4066 INTEGRATED BAY EXTRA
+oobb_details:
+    depth: 24
+    height: 11
+    kind: integrated
+    printed_pieces:
+    -   index: 1
+        name: Shelf with posts
+        part: shelf
+        plate: 1
+        quantity: 1
+        role: shelf
+        slot: 1
+        source: part_1/3dpr
+    -   index: 2
+        name: Top frame
+        part: base
+        plate: 2
+        quantity: 1
+        role: cap
+        slot: 1
+        source: part_2/3dpr
+    width: 11
+oomp_key: oomp_project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra
+part_number: ''
+project_name: oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf
+size: oomlout
+taxonomy_1: project
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Project
+taxonomy_1_first_letter: p
+taxonomy_1_first_letter_upper: P
+taxonomy_1_length_1: p
+taxonomy_1_length_2: pr
+taxonomy_1_length_3: pro
+taxonomy_1_length_4: proj
+taxonomy_1_length_5: proje
+taxonomy_1_upper: PROJECT
+taxonomy_1_upper_length_1: P
+taxonomy_1_upper_length_2: PR
+taxonomy_1_upper_length_3: PRO
+taxonomy_1_upper_length_4: PROJ
+taxonomy_1_upper_length_5: PROJE
+taxonomy_2: github
+taxonomy_2_capital: Github
+taxonomy_2_first_letter: g
+taxonomy_2_first_letter_upper: G
+taxonomy_2_length_1: g
+taxonomy_2_length_2: gi
+taxonomy_2_length_3: git
+taxonomy_2_length_4: gith
+taxonomy_2_length_5: githu
+taxonomy_2_upper: GITHUB
+taxonomy_2_upper_length_1: G
+taxonomy_2_upper_length_2: GI
+taxonomy_2_upper_length_3: GIT
+taxonomy_2_upper_length_4: GITH
+taxonomy_2_upper_length_5: GITHU
+taxonomy_3: oomlout
+taxonomy_3_capital: Oomlout
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: oo
+taxonomy_3_length_3: oom
+taxonomy_3_length_4: ooml
+taxonomy_3_length_5: oomlo
+taxonomy_3_upper: OOMLOUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OO
+taxonomy_3_upper_length_3: OOM
+taxonomy_3_upper_length_4: OOML
+taxonomy_3_upper_length_5: OOMLO
+taxonomy_4: oomlout_oobb_organizing_project_bolt_pac
+taxonomy_4_capital: Oomlout Oobb Organizing Project Bolt Pac
+taxonomy_4_first_letter: o
+taxonomy_4_first_letter_upper: O
+taxonomy_4_length_1: o
+taxonomy_4_length_2: oo
+taxonomy_4_length_3: oom
+taxonomy_4_length_4: ooml
+taxonomy_4_length_5: oomlo
+taxonomy_4_upper: OOMLOUT_OOBB_ORGANIZING_PROJECT_BOLT_PAC
+taxonomy_4_upper_length_1: O
+taxonomy_4_upper_length_2: OO
+taxonomy_4_upper_length_3: OOM
+taxonomy_4_upper_length_4: OOML
+taxonomy_4_upper_length_5: OOMLO
+taxonomy_5: version_3_t4066
+taxonomy_5_capital: Version 3 T4066
+taxonomy_5_first_letter: v
+taxonomy_5_first_letter_upper: V
+taxonomy_5_length_1: v
+taxonomy_5_length_2: ve
+taxonomy_5_length_3: ver
+taxonomy_5_length_4: vers
+taxonomy_5_length_5: versi
+taxonomy_5_upper: VERSION_3_T4066
+taxonomy_5_upper_length_1: V
+taxonomy_5_upper_length_2: VE
+taxonomy_5_upper_length_3: VER
+taxonomy_5_upper_length_4: VERS
+taxonomy_5_upper_length_5: VERSI
+taxonomy_6: integrated_bay_extra
+taxonomy_6_capital: Integrated Bay Extra
+taxonomy_6_first_letter: i
+taxonomy_6_first_letter_upper: I
+taxonomy_6_length_1: i
+taxonomy_6_length_2: in
+taxonomy_6_length_3: int
+taxonomy_6_length_4: inte
+taxonomy_6_length_5: integ
+taxonomy_6_upper: INTEGRATED_BAY_EXTRA
+taxonomy_6_upper_length_1: I
+taxonomy_6_upper_length_2: IN
+taxonomy_6_upper_length_3: INT
+taxonomy_6_upper_length_4: INTE
+taxonomy_6_upper_length_5: INTEG
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness: 24
+type: github
+url_chat: ''
+width: 11

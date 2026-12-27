@@ -1,0 +1,8 @@
+*.3mf binary
+*.pdf binary
+*.png binary
+*.html text eol=lf
+*.csv text eol=lf
+/parts/project*/**/*.stl binary
+/parts/project*/**/*.scad text eol=lf
+/source_file/*.scad text eol=lf

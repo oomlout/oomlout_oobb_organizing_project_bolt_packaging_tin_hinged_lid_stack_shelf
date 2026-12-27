@@ -1,0 +1,53 @@
+assembly_details:
+  hardware: {}
+  steps: []
+classification: project
+color: oomlout_oobb_organizing_project_bolt_pac
+depth: 24
+description_extra: base_only_extra
+description_main: version_3_11_width_11_height_24_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 11
+manufacturer: ''
+name: version_3
+oobb_details:
+  depth: 24
+  height: 11
+  kind: base
+  printed_pieces:
+  - index: 1
+    name: Flat frame
+    part: base
+    plate: 1
+    quantity: 1
+    role: base
+    slot: 1
+    source: 3dpr
+  width: 11
+part_number: ''
+size: oomlout
+taxonomy_1: project
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: github
+taxonomy_3: oomlout
+taxonomy_4: oomlout_oobb_organizing_project_bolt_pac
+taxonomy_5: version_3_11_width_11_height_24_mm_depth
+taxonomy_6: base_only_extra
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness: 24
+type: github
+width: 11

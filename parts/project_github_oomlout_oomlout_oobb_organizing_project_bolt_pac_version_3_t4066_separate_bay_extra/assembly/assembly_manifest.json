@@ -1,0 +1,425 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "base": {
+      "key": "base",
+      "id": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_1",
+      "name": "Bottom frame",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "1hn74r_1",
+      "short_url": "https://oom.lt/a/1hn74r_1",
+      "short_label": "oom.lt/a/1hn74r_1",
+      "links": {
+        "a": "https://oom.lt/a/1hn74r_1",
+        "bip": "https://oom.lt/bip/change_machine_abstract_afraid_1",
+        "md5": "https://oom.lt/md5/2630b0_1",
+        "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_1",
+      "md5": "2630b003824439ce6684776118275feb",
+      "plate": 1,
+      "step": 1,
+      "bip_url": "https://oom.lt/bip/change_machine_abstract_afraid_1",
+      "md5_url": "https://oom.lt/md5/2630b0_1",
+      "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_1"
+    },
+    "spacer": {
+      "key": "spacer",
+      "id": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_2",
+      "name": "Spacer",
+      "quantity": 11,
+      "index": 2,
+      "md5_6_alpha": "1hn74r_2",
+      "short_url": "https://oom.lt/a/1hn74r_2",
+      "short_label": "oom.lt/a/1hn74r_2",
+      "links": {
+        "a": "https://oom.lt/a/1hn74r_2",
+        "bip": "https://oom.lt/bip/change_machine_abstract_afraid_2",
+        "md5": "https://oom.lt/md5/2630b0_2",
+        "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_2",
+      "md5": "2630b003824439ce6684776118275feb",
+      "plate": 1,
+      "step": 2,
+      "bip_url": "https://oom.lt/bip/change_machine_abstract_afraid_2",
+      "md5_url": "https://oom.lt/md5/2630b0_2",
+      "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_2"
+    },
+    "cap": {
+      "key": "cap",
+      "id": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_3",
+      "name": "Top frame",
+      "quantity": 1,
+      "index": 3,
+      "md5_6_alpha": "1hn74r_3",
+      "short_url": "https://oom.lt/a/1hn74r_3",
+      "short_label": "oom.lt/a/1hn74r_3",
+      "links": {
+        "a": "https://oom.lt/a/1hn74r_3",
+        "bip": "https://oom.lt/bip/change_machine_abstract_afraid_3",
+        "md5": "https://oom.lt/md5/2630b0_3",
+        "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_3"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_3",
+      "md5": "2630b003824439ce6684776118275feb",
+      "plate": 2,
+      "step": 2,
+      "bip_url": "https://oom.lt/bip/change_machine_abstract_afraid_3",
+      "md5_url": "https://oom.lt/md5/2630b0_3",
+      "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_3"
+    },
+    "bolt": {
+      "id": "hardware_bolt_m6_40_mm_length",
+      "md5": "e218f0ec8a75c77df90fa08bfeb3df2c",
+      "md5_6_alpha": "8tl9sg",
+      "short_url": "https://oom.lt/a/8tl9sg",
+      "bip_url": "https://oom.lt/bip/tilt_shy_depth_belt",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_bolt_m6_40_mm_length",
+      "record_sha": "95d7749fdae150054582fcd401817dc8c19c4778",
+      "key": "bolt",
+      "name": "M6 x 40 bolt",
+      "quantity": 11,
+      "short_label": "oom.lt/a/8tl9sg",
+      "step": 1
+    },
+    "nut": {
+      "id": "hardware_nut_m6",
+      "md5": "0c5aa07f0758332d210758db9c5a2270",
+      "md5_6_alpha": "hcpsye",
+      "short_url": "https://oom.lt/a/hcpsye",
+      "bip_url": "https://oom.lt/bip/arrange_steak_cabin_attitude",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+      "record_sha": "550f01a9b0284e035d455a4a9fddd35054b1b65c",
+      "key": "nut",
+      "name": "M6 nut",
+      "quantity": 11,
+      "short_label": "oom.lt/a/hcpsye",
+      "step": 3
+    },
+    "tin": {
+      "id": "packaging_tin_hinged_lid_169_mm_width_130_mm_height_18_mm_depth_350_ml_tinware_direct_t4066",
+      "md5": "a65de53d6d59292797c98b9e15f69c27",
+      "md5_6_alpha": "6hotht",
+      "short_url": "https://oom.lt/a/6hotht",
+      "bip_url": "https://oom.lt/bip/lumber_surprise_april_rigid",
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/packaging_tin_hinged_lid_169_mm_width_130_mm_height_18_mm_depth_350_ml_tinware_direct_t4066",
+      "record_sha": "9e6a24410881baa91689d1c02be88ef6666d3e04",
+      "key": "tin",
+      "name": "T4066 tin",
+      "quantity": 1,
+      "short_label": "oom.lt/a/6hotht",
+      "step": 4
+    }
+  },
+  "steps": [
+    {
+      "action": "Pass eleven bolts up through the bottom frame. Face the edge with just two corner holes towards you.",
+      "add": [
+        "base",
+        "bolt"
+      ],
+      "title": "Start the bolts",
+      "key": "step_01",
+      "number": 1,
+      "loose_parts": {
+        "base": 1,
+        "bolt": 11
+      }
+    },
+    {
+      "action": "Slide one spacer onto each bolt. Lower the top frame. Match all eleven holes and keep the five-hole edge at the back.",
+      "add": [
+        "spacer",
+        "cap"
+      ],
+      "title": "Fit the top",
+      "key": "step_02",
+      "number": 2,
+      "loose_parts": {
+        "spacer": 11,
+        "cap": 1
+      }
+    },
+    {
+      "action": "Start all 11 nuts by hand. Check thread engagement and tighten evenly without bowing either frame.",
+      "add": [
+        "nut"
+      ],
+      "title": "Secure the frame",
+      "key": "step_03",
+      "number": 3,
+      "loose_parts": {
+        "nut": 11
+      }
+    },
+    {
+      "action": "Slide the closed tin in narrow end first. Leave the front projecting for a grip. Remove the tin before opening it.",
+      "add": [
+        "tin"
+      ],
+      "title": "Test the tin",
+      "key": "step_04",
+      "number": 4,
+      "loose_parts": {
+        "tin": 1
+      }
+    }
+  ],
+  "printed_keys": [
+    "base",
+    "spacer",
+    "cap"
+  ],
+  "configuration_title": "T4066 / 24 mm gap / loose spacers",
+  "physical_item_count": 36,
+  "book": {
+    "cover_title": "Hinged tin shelf",
+    "cover_subtitle": "T4066 / 24 mm gap / loose spacers",
+    "logo_svg": "source_file/oomlout_logo_unshaded_original.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf",
+    "project_name": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra",
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra",
+    "details_title": "Build one bay for a T4066 tin",
+    "details": [
+      "Print both plates. Plate 1 has the bottom frame and eleven spacers. Plate 2 has the second flat frame.",
+      "Orange represents the closed T4066 tin (130 mm across, 169 mm long, 18 mm high). The A5 T4005 is too large.",
+      "1. Pass eleven bolts up through the bottom frame. Face the edge with just two corner holes towards you.",
+      "2. Slide one spacer onto each bolt. Lower the top frame. Match all eleven holes and keep the five-hole edge at the back.",
+      "3. Start all 11 nuts by hand. Check thread engagement and tighten evenly without bowing either frame.",
+      "4. Slide the closed tin in narrow end first. Leave the front projecting for a grip. Remove the tin before opening it.",
+      "The 24 mm gap leaves 6 mm above the closed tin. Allow about 20 mm projection at the open end. Bolt heads sit underneath.",
+      "AI-generated CAD illustrations. Physical fit and load capacity are untested."
+    ],
+    "parts_title": "Parts",
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware and tin",
+    "rear_caption": "Top off, open edge below",
+    "front_caption": "Opening with the tin in place",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "intersections_mm3": {
+    "base/spacer": 7.579122514774402e-14,
+    "base/cap": 0,
+    "base/bolt": 0.0,
+    "base/nut": 0,
+    "base/tin": 0.0,
+    "spacer/cap": 3.031649005909761e-12,
+    "spacer/bolt": 0,
+    "spacer/nut": 0,
+    "spacer/tin": 0,
+    "cap/bolt": 0,
+    "cap/nut": 0.0,
+    "cap/tin": 0,
+    "bolt/nut": 0,
+    "bolt/tin": 0,
+    "nut/tin": 0,
+    "slide/base": 0,
+    "slide/spacer": 0,
+    "slide/cap": 0,
+    "slide/bolt": 0,
+    "slide/nut": 0
+  },
+  "source_sha256": {
+    "working.3mf": "9b67844485a87d9fc92c38f6806d278227203c7aa60a4bddc6d237776e69a000",
+    "part_1/3dpr.stl": "5881fb663f8c1c162a59f5dd2b013e7676245526c20bd06d5e617245ae447c4c",
+    "part_2/3dpr.stl": "d1054432df30ba82000be4654bcb4384fbca114cdfc0ab27efc241c7be9bf955",
+    "part_3/3dpr.stl": "5881fb663f8c1c162a59f5dd2b013e7676245526c20bd06d5e617245ae447c4c"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "base",
+        "id": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_1",
+        "name": "Bottom frame",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "1hn74r_1",
+        "short_url": "https://oom.lt/a/1hn74r_1",
+        "short_label": "oom.lt/a/1hn74r_1",
+        "links": {
+          "a": "https://oom.lt/a/1hn74r_1",
+          "bip": "https://oom.lt/bip/change_machine_abstract_afraid_1",
+          "md5": "https://oom.lt/md5/2630b0_1",
+          "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_1",
+        "md5": "2630b003824439ce6684776118275feb",
+        "plate": 1,
+        "step": 1,
+        "bip_url": "https://oom.lt/bip/change_machine_abstract_afraid_1",
+        "md5_url": "https://oom.lt/md5/2630b0_1",
+        "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_1"
+      },
+      {
+        "key": "spacer",
+        "id": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_2",
+        "name": "Spacer",
+        "quantity": 11,
+        "index": 2,
+        "md5_6_alpha": "1hn74r_2",
+        "short_url": "https://oom.lt/a/1hn74r_2",
+        "short_label": "oom.lt/a/1hn74r_2",
+        "links": {
+          "a": "https://oom.lt/a/1hn74r_2",
+          "bip": "https://oom.lt/bip/change_machine_abstract_afraid_2",
+          "md5": "https://oom.lt/md5/2630b0_2",
+          "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_2",
+        "md5": "2630b003824439ce6684776118275feb",
+        "plate": 1,
+        "step": 2,
+        "bip_url": "https://oom.lt/bip/change_machine_abstract_afraid_2",
+        "md5_url": "https://oom.lt/md5/2630b0_2",
+        "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_2"
+      },
+      {
+        "key": "cap",
+        "id": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_3",
+        "name": "Top frame",
+        "quantity": 1,
+        "index": 3,
+        "md5_6_alpha": "1hn74r_3",
+        "short_url": "https://oom.lt/a/1hn74r_3",
+        "short_label": "oom.lt/a/1hn74r_3",
+        "links": {
+          "a": "https://oom.lt/a/1hn74r_3",
+          "bip": "https://oom.lt/bip/change_machine_abstract_afraid_3",
+          "md5": "https://oom.lt/md5/2630b0_3",
+          "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_3"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra/part_3",
+        "md5": "2630b003824439ce6684776118275feb",
+        "plate": 2,
+        "step": 2,
+        "bip_url": "https://oom.lt/bip/change_machine_abstract_afraid_3",
+        "md5_url": "https://oom.lt/md5/2630b0_3",
+        "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_3"
+      }
+    ],
+    "hardware": [
+      {
+        "id": "hardware_bolt_m6_40_mm_length",
+        "md5": "e218f0ec8a75c77df90fa08bfeb3df2c",
+        "md5_6_alpha": "8tl9sg",
+        "short_url": "https://oom.lt/a/8tl9sg",
+        "bip_url": "https://oom.lt/bip/tilt_shy_depth_belt",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_bolt_m6_40_mm_length",
+        "record_sha": "95d7749fdae150054582fcd401817dc8c19c4778",
+        "key": "bolt",
+        "name": "M6 x 40 bolt",
+        "quantity": 11,
+        "short_label": "oom.lt/a/8tl9sg",
+        "step": 1
+      },
+      {
+        "id": "hardware_nut_m6",
+        "md5": "0c5aa07f0758332d210758db9c5a2270",
+        "md5_6_alpha": "hcpsye",
+        "short_url": "https://oom.lt/a/hcpsye",
+        "bip_url": "https://oom.lt/bip/arrange_steak_cabin_attitude",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+        "record_sha": "550f01a9b0284e035d455a4a9fddd35054b1b65c",
+        "key": "nut",
+        "name": "M6 nut",
+        "quantity": 11,
+        "short_label": "oom.lt/a/hcpsye",
+        "step": 3
+      },
+      {
+        "id": "packaging_tin_hinged_lid_169_mm_width_130_mm_height_18_mm_depth_350_ml_tinware_direct_t4066",
+        "md5": "a65de53d6d59292797c98b9e15f69c27",
+        "md5_6_alpha": "6hotht",
+        "short_url": "https://oom.lt/a/6hotht",
+        "bip_url": "https://oom.lt/bip/lumber_surprise_april_rigid",
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf/tree/main/parts/packaging_tin_hinged_lid_169_mm_width_130_mm_height_18_mm_depth_350_ml_tinware_direct_t4066",
+        "record_sha": "9e6a24410881baa91689d1c02be88ef6666d3e04",
+        "key": "tin",
+        "name": "T4066 tin",
+        "quantity": 1,
+        "short_label": "oom.lt/a/6hotht",
+        "step": 4
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 13
+}

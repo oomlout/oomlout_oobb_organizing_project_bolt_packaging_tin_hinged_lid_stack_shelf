@@ -1,0 +1,55 @@
+project: Shelf with fixed posts
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 50bfb3a708dc3ac68870039cc038b30625313e4d9f32596f99a9b7b533734fb6
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_11_width_11_height_24_mm_depth
+    name: Shelf with fixed posts
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_11_width_11_height_24_mm_depth/3dpr.stl
+    source_sha256:
+    - 967e36a7f0a0955e605d665046abed87ebc66c601516293b1b0caf7e88db9c30
+    objects:
+    - name: Shelf with fixed posts
+      filament: 1
+    printed_pieces: 1
+    notes: Replacement layout. Print flat.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 50bfb3a708dc3ac68870039cc038b30625313e4d9f32596f99a9b7b533734fb6
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6918230
+    warnings: ''
+    pause_after_mm: []

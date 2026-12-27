@@ -1,0 +1,26 @@
+kind: separate
+width: 11
+height: 11
+depth: 24
+printed_pieces:
+- role: base
+  part: base
+  name: Bottom frame
+  quantity: 1
+  plate: 1
+  index: 1
+  slot: 1
+- role: spacer
+  part: spacer
+  name: Spacer
+  quantity: 11
+  plate: 1
+  index: 2
+  slot: 1
+- role: cap
+  part: base
+  name: Top frame
+  quantity: 1
+  plate: 2
+  index: 3
+  slot: 1

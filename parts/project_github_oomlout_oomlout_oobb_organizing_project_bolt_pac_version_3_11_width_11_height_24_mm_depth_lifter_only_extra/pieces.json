@@ -1,0 +1,23 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_11_width_11_height_24_mm_depth_lifter_only_extra",
+    "index": 1,
+    "role": "spacer",
+    "name": "Spacer",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/41ijef_1",
+      "bip": "https://oom.lt/bip/guide_school_meat_marble_1",
+      "md5": "https://oom.lt/md5/67981a_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_11_width_11_height_24_mm_depth_lifter_only_extra_1"
+    },
+    "quantity": 11,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print eleven upright spacers for one loose-post bay. The single STL in part_1 contains one spare.",
+    "png_sha256": "480f83203769c82f6aab946746775f9337ea79242751e0809e7320245eafb8e9",
+    "stl_sha256": "d1054432df30ba82000be4654bcb4384fbca114cdfc0ab27efc241c7be9bf955",
+    "scad_sha256": "513c64eefa2c436afe1afe952ebbccd3ae3bdcf85c7ba9391bc5ea949a76dbf4"
+  }
+]

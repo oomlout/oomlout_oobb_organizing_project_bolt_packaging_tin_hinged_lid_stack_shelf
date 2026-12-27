@@ -1,0 +1,16 @@
+# Top frame
+
+[Complete design and assembly](../) · Piece 2 · Plate 2 · Quantity 1
+
+[<img src="3dpr.png" width="320" alt="Top frame">](3dpr.png)
+
+[Printable STL](3dpr.stl) · [OpenSCAD source](3dpr.scad) · [Piece record](piece.yaml)
+
+Print both plates. Plate 1 has the shelf with posts. Plate 2 has the flat top frame. The STL and standalone OpenSCAD file each contain one piece. Short links need the separate OOMP redirect index.
+
+| Code | Short link |
+| --- | --- |
+| Alpha (6 characters) | [oom.lt/a/72308o_2](https://oom.lt/a/72308o_2) |
+| BIP39 (4 words) | [oom.lt/bip/reject_beyond_attack_okay_2](https://oom.lt/bip/reject_beyond_attack_okay_2) |
+| MD5 | [oom.lt/md5/b4e2b8_2](https://oom.lt/md5/b4e2b8_2) |
+| OOMP | [oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra_2](https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra_2) |

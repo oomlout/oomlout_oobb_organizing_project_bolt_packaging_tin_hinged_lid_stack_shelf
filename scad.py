@@ -1,3 +1,9 @@
+"""Legacy version 1-3 reference. The CLI uses the current modular pipeline."""
+if __name__=="__main__":
+    from action_make_all import cli
+    cli()
+    raise SystemExit(0)
+
 import copy
 import opsc
 import oobb
@@ -7,7 +13,8 @@ import os
 import scad_help
 
 def main(**kwargs):
-    make_scad(**kwargs)
+    from working_scad import main as generate
+    generate(**kwargs)
 
 def make_scad(**kwargs):
     parts = []
@@ -586,7 +593,3 @@ def get_version_1(thing, **kwargs):
         p3["pos"] = pos1
         #p3["m"] = "#"
         oobb_base.append_full(thing,**p3)
-
-if __name__ == '__main__':
-    kwargs = {}
-    main(**kwargs)

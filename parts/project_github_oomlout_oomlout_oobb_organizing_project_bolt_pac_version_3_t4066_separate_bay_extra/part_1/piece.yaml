@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra
+index: 1
+role: base
+name: Bottom frame
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/1hn74r_1
+  bip: https://oom.lt/bip/change_machine_abstract_afraid_1
+  md5: https://oom.lt/md5/2630b0_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print both plates. Plate 1 has the bottom frame and eleven spacers. Plate 2
+  has the second flat frame.
+png_sha256: 3ad698c224ea683ebd6a71c016d82490051f4a6ef88417c6e9437a77a173cc5b
+stl_sha256: 5881fb663f8c1c162a59f5dd2b013e7676245526c20bd06d5e617245ae447c4c
+scad_sha256: 08f79af6c13251cbfcfb9d4fabe9356acf413030f5ed1ff7163ec45b5de60c38

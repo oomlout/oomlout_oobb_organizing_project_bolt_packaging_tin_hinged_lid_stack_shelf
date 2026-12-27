@@ -1,0 +1,65 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra",
+    "index": 1,
+    "role": "base",
+    "name": "Bottom frame",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/1hn74r_1",
+      "bip": "https://oom.lt/bip/change_machine_abstract_afraid_1",
+      "md5": "https://oom.lt/md5/2630b0_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both plates. Plate 1 has the bottom frame and eleven spacers. Plate 2 has the second flat frame.",
+    "png_sha256": "3ad698c224ea683ebd6a71c016d82490051f4a6ef88417c6e9437a77a173cc5b",
+    "stl_sha256": "5881fb663f8c1c162a59f5dd2b013e7676245526c20bd06d5e617245ae447c4c",
+    "scad_sha256": "08f79af6c13251cbfcfb9d4fabe9356acf413030f5ed1ff7163ec45b5de60c38"
+  },
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra",
+    "index": 2,
+    "role": "spacer",
+    "name": "Spacer",
+    "folder": "part_2",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/1hn74r_2",
+      "bip": "https://oom.lt/bip/change_machine_abstract_afraid_2",
+      "md5": "https://oom.lt/md5/2630b0_2",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_2"
+    },
+    "quantity": 11,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both plates. Plate 1 has the bottom frame and eleven spacers. Plate 2 has the second flat frame.",
+    "png_sha256": "40a92ff320db06b9c10b86e84d13353152f1c01e5eb13674ff76f53fa7cead14",
+    "stl_sha256": "d1054432df30ba82000be4654bcb4384fbca114cdfc0ab27efc241c7be9bf955",
+    "scad_sha256": "513c64eefa2c436afe1afe952ebbccd3ae3bdcf85c7ba9391bc5ea949a76dbf4"
+  },
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra",
+    "index": 3,
+    "role": "cap",
+    "name": "Top frame",
+    "folder": "part_3",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/1hn74r_3",
+      "bip": "https://oom.lt/bip/change_machine_abstract_afraid_3",
+      "md5": "https://oom.lt/md5/2630b0_3",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_separate_bay_extra_3"
+    },
+    "quantity": 1,
+    "plate": 2,
+    "filament": 1,
+    "usage": "Print both plates. Plate 1 has the bottom frame and eleven spacers. Plate 2 has the second flat frame.",
+    "png_sha256": "e5e2832757e68491b1c47479a0e5ab554c674e492ffcb04525499d5a154e6007",
+    "stl_sha256": "5881fb663f8c1c162a59f5dd2b013e7676245526c20bd06d5e617245ae447c4c",
+    "scad_sha256": "08f79af6c13251cbfcfb9d4fabe9356acf413030f5ed1ff7163ec45b5de60c38"
+  }
+]
