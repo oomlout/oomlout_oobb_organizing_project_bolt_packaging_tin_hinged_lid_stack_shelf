@@ -37,7 +37,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the tin envelope, shelf clearance and post locations. The separate-post option uses eleven lifters. Retain the original spare IDs.
+**Check the result** — Check the tin envelope, shelf clearance and post locations. The separate-post option uses eleven lifters. Retain the original spare IDs. Measure the closed tin including hinge and rolled rim. The fixed-post T4066 bay provides a 21 mm gap.
 
 [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 2 indexed pieces](part_1/)
 <!-- workshop:end -->

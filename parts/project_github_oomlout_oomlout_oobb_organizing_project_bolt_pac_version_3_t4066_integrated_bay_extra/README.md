@@ -1,6 +1,10 @@
 # T4066 / 21 mm gap / fixed posts
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf)
+
+**Before you print** — Measure the closed tin including hinge and rolled rim. The fixed-post T4066 bay provides a 21 mm gap.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
 
