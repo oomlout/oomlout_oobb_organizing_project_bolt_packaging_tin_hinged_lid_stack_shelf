@@ -1,5 +1,9 @@
 # Shelf with fixed posts
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [Selector](https://github.com/oomlout/oomlout_oobb_organizing_project_bolt_packaging_tin_hinged_lid_stack_shelf) | [Print project](working.3mf) | [Plate contents](plates.yaml) | [Label](label_oomp.svg)
 
 ![Shelf with fixed posts](3dpr_presentation.png)

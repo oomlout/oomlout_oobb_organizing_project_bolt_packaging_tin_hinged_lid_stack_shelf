@@ -1,0 +1,53 @@
+{
+  "home": "readme.md",
+  "id": "project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra",
+  "example": "a sliding tin bay",
+  "purpose": "Stack hinged tins in open-front bays. Choose fixed posts or separate lifters according to the headroom required.",
+  "caption": "A representative T4066 tin slides out beneath the upper frame. Four OOMP M6 × 35 mm bolts tie the fixed-post bay together.",
+  "check": "Measure the closed tin including hinge and rolled rim. The fixed-post T4066 bay provides a 21 mm gap.",
+  "verify": "Check the tin envelope, shelf clearance and post locations. The separate-post option uses eleven lifters. Retain the original spare IDs.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/",
+      "Example design"
+    ],
+    [
+      "parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/assembly/assembly_instructions.html",
+      "Offline guide"
+    ],
+    [
+      "parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/assembly/assembly_instructions.pdf",
+      "Assembly PDF"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}

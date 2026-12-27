@@ -1,5 +1,19 @@
 # Stack shelves for hinged tins
 
+<!-- workshop:start -->
+Stack hinged tins in open-front bays. Choose fixed posts or separate lifters according to the headroom required.
+
+[Example design](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/) · [Print project](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/working.3mf) · [Offline guide](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/assembly/assembly_instructions.html) · [Assembly PDF](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a sliding tin bay](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*A representative T4066 tin slides out beneath the upper frame. Four OOMP M6 × 35 mm bolts tie the fixed-post bay together.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Measure the closed tin including hinge and rolled rim. The fixed-post T4066 bay provides a 21 mm gap.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Slide the closed **T4066** tin into a 164 x 164 mm rack. Choose the fixed posts for fewer pieces or loose spacers for an extra 3 mm of clearance. Each example holds one tin.
 
 [![Fixed-post rack with the tin envelope in orange](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/3dpr_presentation.png)](parts/project_github_oomlout_oomlout_oobb_organizing_project_bolt_pac_version_3_t4066_integrated_bay_extra/)
